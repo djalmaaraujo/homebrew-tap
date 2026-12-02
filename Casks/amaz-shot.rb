@@ -1,6 +1,6 @@
 cask "amaz-shot" do
-  version "1.0.0"
-  sha256 "a1b133313a1a046c976a2b80a3043cd48bd8e7836b1e2bbe8590cb636e4a5cd1"
+  version "1.1.0"
+  sha256 "75e1b8ca3bdf0f0ee0ee6e84747889f948d5a73791c8eccef3cc7eaa7b20b5ed"
 
   url "https://github.com/djalmaaraujo/amaz-shot/releases/download/v#{version}/Amazshot.app.zip"
   name "Amazshot"
@@ -11,6 +11,7 @@ cask "amaz-shot" do
   depends_on macos: :sonoma
 
   app "Amazshot.app"
+  binary "#{appdir}/Amazshot.app/Contents/MacOS/Amazshot", target: "amazshot"
 
   postflight_steps do
     run "/usr/bin/xattr", args: ["-cr", "{{staged_path}}/Amazshot.app"]
