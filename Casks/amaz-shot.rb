@@ -1,12 +1,13 @@
 cask "amaz-shot" do
-  version "1.4.0"
-  sha256 "8ce7b83acc8fa7a023f308377e15f3bdc4457d9e99b19b55aa0160679d48db8f"
+  version "1.5.0"
+  sha256 "caf9f5bea70ee4e14942255d6f54a9d218710d89b401b95f34b1ff22eb4af9ba"
 
   url "https://github.com/djalmaaraujo/amaz-shot/releases/download/v#{version}/Amazshot.app.zip"
   name "Amazshot"
   desc "Capture, annotate and share screenshots from the menu bar"
   homepage "https://github.com/djalmaaraujo/amaz-shot"
 
+  auto_updates true
   depends_on arch: :arm64
   depends_on macos: :sonoma
 
