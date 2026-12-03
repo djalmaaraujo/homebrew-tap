@@ -1,6 +1,6 @@
 cask "amaz-shot" do
-  version "1.1.1"
-  sha256 "bc39b3927b1b237d241c182cb6623031bfeec163fd39fa603ba5a0a422a78d3c"
+  version "1.2.0"
+  sha256 "aa2fdfb12db31b96e8e37d2aa3fc9183fb35ff9ad1064d11c4548cd022e70da8"
 
   url "https://github.com/djalmaaraujo/amaz-shot/releases/download/v#{version}/Amazshot.app.zip"
   name "Amazshot"
