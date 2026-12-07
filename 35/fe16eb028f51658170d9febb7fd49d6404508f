@@ -1,0 +1,14 @@
+Casks/amaz-shot.rb
+  h_4716746d570273 2-3
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "35fe16eb028f51658170d9febb7fd49d6404508f",
+  "prompts": {},
+  "humans": {
+    "h_4716746d570273": {
+      "author": "Djalma Araújo <djalma@nossomos.cc>"
+    }
+  }
+}
